@@ -55,7 +55,7 @@ describe("agent-config sync", () => {
       for (const file of expected) {
         assert.ok(fs.existsSync(file), `缺少同步目标：${file}`);
         if (!win) {
-          assert.ok(fs.lstatSync(file).isSymbolicLink(), `macOS/Linux 应为软链：${file}`);
+          assert.ok(fs.lstatSync(file).isSymbolicLink(), `macOS 应为软链：${file}`);
         }
       }
 
